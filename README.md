@@ -1,2 +1,1 @@
-# yazi
-c++ framework
+A high-concurrency network service framework developed based on C++11, achieving millions of connections and microsecond response on a single machine. It adopts the Reactor + multi-threaded model architecture, supports dynamic loading of business plug-ins, and is suitable for high-throughput, low-latency scenarios.
